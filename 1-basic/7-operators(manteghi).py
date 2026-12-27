@@ -17,8 +17,8 @@ a = False
 b = True
 c = False
 d = True
-print(a or b)
-print(a or c)
+print(a or b) 
+print(a or c) 
 print(b or d)
 
 print(40*"-")

@@ -4,7 +4,7 @@
 # &    |    ^   ~   >>  <<
 
 # system adad
-x = 25
+x = 14
 print("binary:",bin(x))
 print("oct:",oct(x))
 print("hex",hex(x))
